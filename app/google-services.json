@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897562225002",
+    "project_id": "sparkup-276f4",
+    "storage_bucket": "sparkup-276f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897562225002:android:61a79b1b48db7aeb715d13",
+        "android_client_info": {
+          "package_name": "com.example.possystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEItNhYUpSsYp818nYjt3gezZ_Erw-074"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
